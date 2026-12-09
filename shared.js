@@ -6,3 +6,5 @@ const contactIcons={Email:'✉',Instagram:'◎',WhatsApp:'☏',Facebook:'f'};
 function contactLinks(root,data){root.replaceChildren();for(let [k,icon] of Object.entries(contactIcons)){let v=(data[k]||'').trim();if(!v)continue;let a=document.createElement('a');a.className='contactIcon';a.textContent=icon;a.title=k;a.setAttribute('aria-label',k);try{if(k==='Email'){a.href='mailto:'+v.replace(/^mailto:/i,'')}else{let u=new URL(v);if(u.protocol!=='https:')continue;a.href=u.href;a.target='_blank';a.rel='noopener noreferrer'}root.append(a)}catch{}}}
 
 function sampleItems(items,n){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)}
+
+function sampleReelGroups(items){return sampleItems([...new Set(items.map(p=>p.category))],2).map(category=>({category,items:sampleItems(items.filter(p=>p.category===category),4)}))}

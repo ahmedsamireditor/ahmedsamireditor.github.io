@@ -3,3 +3,5 @@
 .brandArchive .person img{object-fit:contain;padding:8px}.heading a{color:#a8cfb4;white-space:nowrap;margin-left:12px}.brandTrack{gap:0}.brandArchive,.page>.people{margin:30px 0}.heading{gap:12px}
 
 .emptyState{max-width:none;border:1px dashed #355440;border-radius:12px;padding:28px;margin:16px 0 30px;color:#a8c5b1;background:#101a14}.page>.sub{line-height:1.05}.page>p{margin-bottom:24px}#gallery>section{margin-top:36px}#gallery h3{font-size:clamp(20px,3vw,30px);border-bottom:1px solid #294335;padding-bottom:12px}.backLink{margin:28px 0}.heading{flex-wrap:wrap}.heading h2{margin:0}.heading a{border:1px solid #355440;padding:8px 14px;border-radius:6px}#contact{min-height:50vh}#contacts{margin:30px 0}#brands .emptyState{min-width:min(75vw,500px)}@media(max-width:700px){header{flex-wrap:wrap}nav{gap:14px}.heading h2{font-size:21px}}
+
+.featuredGroups>section{margin-top:26px}.featuredGroups h3{font-size:clamp(18px,2.5vw,26px);color:#a8cfb4;border-bottom:1px solid #294335;padding-bottom:10px}.featuredGroups .gallery{margin-top:16px}
