@@ -8,3 +8,5 @@ const projects = [
  {title:'Creative Reel',category:'Creative Reels',url:'',thumbnail:''}
 ];
 const contacts = {Email:'',Instagram:'',WhatsApp:''};
+
+const categories=['Product Reels','Food & Beverage','Medical Reels','Commercial Reels','Talking Head','Creative Reels'];
