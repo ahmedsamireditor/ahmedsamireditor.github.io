@@ -1,0 +1,71 @@
+{
+  "name": "Ahmed Samir",
+  "job": "Video Editor / Motion Designer",
+  "intro": "Turning ideas into compelling short-form visual stories through editing, motion and rhythm.",
+  "about": "I'm a video editor and motion designer focused on short-form content. I bring ideas to life through visual storytelling, thoughtful pacing and motion design.",
+  "focus": "My focus: Reels editing · Motion design · Creative visual storytelling.",
+  "profile": "assets/profile.webp",
+  "projects": [
+    {
+      "title": "Product Reel",
+      "category": "Business Reels",
+      "url": "https://www.instagram.com/reel/DgDUaG_IP-h/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "thumbnail": ""
+    },
+    {
+      "title": "Food & Beverage Reel",
+      "category": "Food & Beverage",
+      "url": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Medical Reel",
+      "category": "Medical Reels",
+      "url": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Commercial Reel",
+      "category": "Commercial Reels",
+      "url": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Talking Head Reel",
+      "category": "Talking Head",
+      "url": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Creative Reel",
+      "category": "Creative Reels",
+      "url": "",
+      "thumbnail": ""
+    }
+  ],
+  "categories": [
+    "Product Reels",
+    "Food & Beverage",
+    "Medical Reels",
+    "Commercial Reels",
+    "Talking Head",
+    "Creative Reels",
+    "Dental Reels",
+    "Real Estate",
+    "Business Reels",
+    "Content Creators",
+    "Fashion & Beauty",
+    "Education",
+    "Fitness & Lifestyle",
+    "Events",
+    "Motion Graphics",
+    "AI Reels"
+  ],
+  "contacts": {
+    "Email": "",
+    "Instagram": "",
+    "WhatsApp": ""
+  },
+  "creators": [],
+  "brands": []
+}
