@@ -1,2 +1,2 @@
-# Ahmed-Samir
-Personal Creative Portfolio
+# Ahmed Samir Portfolio
+Upload index.html, style.css, script.js, projects.js and assets to the root of your GitHub Pages repository. Open index.html locally to preview. Edit projects.js to add video URLs, titles, categories and optional thumbnail paths. YouTube and Vimeo play in a dialog; other links open externally. Replace assets/profile.webp with your own image of the same name. Contact details are placeholders. No paid dependencies.
